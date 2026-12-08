@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Boutique</title>
+<meta name="description" content="Luxury boutique - sarees, bridal wear, kurtis, dresses and custom stitching.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</head>
+<body data-page="home">
+<header id="site-header"></header>
+<main>
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">New Collection</span>
+      <h1>Timeless elegance, <em>tailored</em> for you</h1>
+      <p id="heroDesc">Handpicked sarees, bridal wear, kurtis and dresses - with custom stitching made to your measurements.</p>
+      <div class="hero-btns">
+        <a href="index.html#collections" class="btn btn-outline">Explore Collection</a>
+        <a href="shop.html" class="btn">Shop Now</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img id="heroImg" src="https://images.unsplash.com/photo-1756483510820-4b9302a27556?auto=format&fit=crop&w=1400&q=80" alt="Blush pink silk fabric and rose gold accessories flat lay" onerror="imgFail(this)">
+      <div class="hero-tag">Made to fit. Made for you.</div>
+    </div>
+  </div>
+</section>
+
+<section id="collections" style="padding-bottom:40px">
+  <div class="container cat-head reveal">
+    <div class="sec-head"><span class="eyebrow">Browse</span><h2>Featured Categories</h2><p>Explore our curated collections.</p></div>
+    <div class="arrows"><button id="catPrev" aria-label="Previous">&#8592;</button><button id="catNext" aria-label="Next">&#8594;</button></div>
+  </div>
+  <div class="hscroll" id="catScroll"></div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sec-head reveal"><span class="eyebrow">Our Favourites</span><h2>Featured Products</h2><p>Pieces our customers love the most.</p></div>
+    <div class="pgrid h-mobile reveal" id="featured"></div>
+    <p style="text-align:center;margin-top:48px"><a href="shop.html" class="btn btn-outline">View All Products</a></p>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="container story-grid">
+    <div class="story-img reveal"><img id="storyImg" src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1200&q=80" alt="Inside our boutique" loading="lazy" onerror="imgFail(this)"></div>
+    <div class="story-text reveal">
+      <span class="eyebrow">Our Story</span>
+      <h2>Crafted with love, worn with grace</h2>
+      <p>Our boutique began with a simple belief - every woman deserves clothes that fit her story. From handpicked silk sarees to elegant evening wear, each piece in our collection is chosen for its fabric, finish and timeless charm.</p>
+      <p>Our in-house tailors can also stitch your outfit to your exact measurements, so what you wear is made just for you.</p>
+      <a href="our-story.html" class="btn btn-outline">Discover More</a>
+    </div>
+  </div>
+</section>
+
+<section class="offer">
+  <div class="container reveal">
+    <span class="eyebrow">Special Offer</span>
+    <h2 id="offerTitle">The <em>Festive</em> Edit</h2>
+    <p id="offerText">Up to 25% off on sarees, gowns and occasion wear. Limited time only.</p>
+    <a href="shop.html" class="btn btn-light">Shop Now</a>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sec-head reveal"><span class="eyebrow">Kind Words</span><h2>Loved by Our Customers</h2></div>
+    <div class="quotes reveal">
+      <div class="quote"><span class="stars">★★★★★</span><p>“The blouse fit like a dream. The stitching quality is far better than I expected.”</p><b>Priya S.</b></div>
+      <div class="quote"><span class="stars">★★★★★</span><p>“Ordered my engagement saree here. Beautiful colours and such warm service.”</p><b>Divya R.</b></div>
+      <div class="quote"><span class="stars">★★★★★</span><p>“The kurtis are so comfortable and the fabric feels truly premium. Will order again.”</p><b>Meena K.</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Visit or Message Us</h2>
+        <p style="color:var(--muted)">Have a design in mind? Want a fitting appointment or help choosing fabric? We would love to hear from you.</p>
+        <ul class="contact-list" id="contactList"></ul>
+        <a class="btn wa-btn" id="waBtn" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <form class="form reveal" id="contactForm">
+        <h3>Send us a message</h3>
+        <div class="field"><label for="cn">Your name</label><input id="cn" required></div>
+        <div class="field"><label for="cp">Phone</label><input id="cp" type="tel" required></div>
+        <div class="field"><label for="ct">I would like to</label><select id="ct"><option>Ask a question</option><option>Book a fitting</option><option>Custom stitching</option></select></div>
+        <div class="field"><label for="cm">Message</label><textarea id="cm" required></textarea></div>
+        <button class="btn btn-block">Send via WhatsApp</button>
+      </form>
+    </div>
+    <div class="map reveal"><iframe id="mapFrame" title="Boutique location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="js/home.js"></script>
+</body>
+</html>
